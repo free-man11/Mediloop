@@ -7,7 +7,7 @@ The project focuses on building a scalable and responsive cross-platform mobile 
 ---
 
 ## 🚀 Features
-- Cross-platform support (Android, iOS, Web, Desktop)
+- Cross-platform support (Android, iOS)
 - Modern Flutter UI components
 - Clean project structure for easy maintenance
 - Ready for future integration with APIs and backend services
@@ -17,7 +17,7 @@ The project focuses on building a scalable and responsive cross-platform mobile 
 ## 🛠️ Tech Stack
 - **Framework:** Flutter
 - **Language:** Dart
-- **Platforms:** Android, iOS, Web, Windows, macOS
+- **Platforms:** Android, iOS
 
 ---
 
