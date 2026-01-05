@@ -1,16 +1,37 @@
-# mediloop
+# Mediloop 🩺💊
 
-A new Flutter project.
+Mediloop is a Flutter-based mobile application designed to simplify access to medical services and health-related information through a clean, user-friendly interface.
 
-## Getting Started
+The project focuses on building a scalable and responsive cross-platform mobile app using Flutter and Dart.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
+- Cross-platform support (Android, iOS, Web, Desktop)
+- Modern Flutter UI components
+- Clean project structure for easy maintenance
+- Ready for future integration with APIs and backend services
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+- **Framework:** Flutter
+- **Language:** Dart
+- **Platforms:** Android, iOS, Web, Windows, macOS
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+Make sure you have the following installed:
+- Flutter SDK
+- Dart SDK
+- Android Studio / VS Code
+- Emulator or physical device
+
+### Installation
+Clone the repository:
+```bash
+git clone https://github.com/free-man11/Mediloop.git
+cd Mediloop
